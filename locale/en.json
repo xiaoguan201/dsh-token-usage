@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Workspace usage",
+    "description": "Token usage by workspace and conversation from local session logs, with the real model behind every conversation and subagent.",
+    "detail": "docs/DETAIL.md"
+  }
+}

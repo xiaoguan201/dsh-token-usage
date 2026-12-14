@@ -1,0 +1,45 @@
+{
+  "name": "@local/dsh-token-usage",
+  "version": "1.7.0",
+  "private": true,
+  "type": "module",
+  "description": "Workspace and conversation token usage dashboard with the real model used by every conversation and subagent",
+  "scripts": {
+    "test": "node test/aggregate.test.mjs && node test/host.test.mjs && node test/cache.test.mjs && node test/client.render.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "aggregate.js",
+    "record-cache.js",
+    "compaction-projection.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  }
+}

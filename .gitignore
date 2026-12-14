@@ -1,0 +1,12 @@
+# Local screenshot containing machine-specific workspace names and paths.
+remote-token-usage.png
+
+# OS / editor / dependency noise.
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
+
+# Local secrets, if any are ever created here.
+.env
+.env.*

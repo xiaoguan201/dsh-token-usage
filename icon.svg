@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Workspace usage">
+  <defs>
+    <linearGradient id="bg" x1="6" y1="4" x2="58" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2f6df6"/>
+      <stop offset="1" stop-color="#17a3a3"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="40" y1="12" x2="56" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffe8a3"/>
+      <stop offset="1" stop-color="#f5b93b"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#bg)"/>
+  <rect x="13" y="34" width="7" height="16" rx="2.2" fill="#ffffff"/>
+  <rect x="24" y="26" width="7" height="24" rx="2.2" fill="#ffffff" opacity="0.86"/>
+  <rect x="35" y="18" width="7" height="32" rx="2.2" fill="#ffffff" opacity="0.7"/>
+  <circle cx="47" cy="20" r="9" fill="url(#coin)" stroke="#ffffff" stroke-width="2"/>
+  <path d="M47 15.5v9M44.5 18.2h5M44.5 21.8h5" stroke="#7a4c05" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M13 52h38" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+</svg>

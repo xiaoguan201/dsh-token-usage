@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "工作区用量",
+    "description": "按工作区与对话统计本地会话日志中的 Token 用量，并还原每个主对话及其子智能体实际使用的模型。",
+    "detail": "docs/DETAIL.md"
+  }
+}
